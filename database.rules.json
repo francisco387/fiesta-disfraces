@@ -1,0 +1,16 @@
+{
+  "rules": {
+    "participants": {
+      ".read": true,
+      ".write": true
+    },
+    "votes": {
+      ".read": true,
+      ".write": true
+    },
+    "announcement": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}
